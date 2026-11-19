@@ -2913,18 +2913,36 @@ h3 {
   text-decoration-color: var(--transparent);
 }
 
-.union-case-page {
+.union-case-page,
+.dion-case-page {
   padding-top: 64px;
   padding-bottom: 0;
 }
 
-.union-intro-text {
+.dion-case-page {
+  padding-bottom: 48px;
+}
+
+.dion-back-link {
+  display: none;
+}
+
+.dion-case-page .hero-title {
+  max-width: none;
+  font-size: clamp(28px, 5vw, 57px);
+  letter-spacing: clamp(2px, 0.45vw, 6px);
+  text-wrap: balance;
+}
+
+.union-intro-text,
+.dion-intro-text {
   display: flex;
   flex-direction: column;
   gap: 24px;
 }
 
-.union-intro-text p {
+.union-intro-text p,
+.dion-intro-text p {
   margin: 0;
 }
 
@@ -2932,7 +2950,8 @@ h3 {
   color: var(--fg);
 }
 
-.union-case-flow {
+.union-case-flow,
+.dion-case-flow {
   gap: 40px;
 }
 
@@ -2956,6 +2975,7 @@ h3 {
 }
 
 .union-wide-media,
+.dion-wide-media,
 .union-system-grid,
 .union-before-after {
   width: min(1080px, calc(100vw - 48px));
@@ -2963,6 +2983,7 @@ h3 {
 }
 
 .union-wide-media,
+.dion-wide-media,
 .union-system-grid > div,
 .union-before-after {
   position: relative;
@@ -2972,15 +2993,51 @@ h3 {
 }
 
 .union-wide-media img,
+.dion-wide-media img,
 .union-wide-media .image-frame,
+.dion-wide-media .image-frame,
 .union-system-grid img {
   width: 100%;
   height: 100%;
 }
 
 .union-wide-media img,
+.dion-wide-media img,
 .union-system-grid img {
   object-fit: cover;
+}
+
+.dion-wide-media { aspect-ratio: 1440 / 780; }
+
+.dion-mobile-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dion-mobile-gallery .case-media-block {
+  gap: 12px;
+}
+
+.dion-mobile-shot {
+  width: 100%;
+  aspect-ratio: 390 / 844;
+  overflow: hidden;
+  border-radius: 10% / 4.6%;
+}
+
+.dion-mobile-shot img,
+.dion-mobile-shot .image-frame {
+  width: 100%;
+  height: 100%;
+}
+
+.dion-mobile-shot img {
+  object-fit: contain;
+}
+
+.dion-mobile-gallery figcaption {
+  text-align: center;
 }
 
 .union-ratio-candidates { aspect-ratio: 1080 / 563; }
@@ -3036,16 +3093,20 @@ h3 {
   object-fit: contain;
 }
 
-.union-presentation-video {
+.union-presentation-video,
+.dion-presentation-video {
   width: min(1080px, calc(100vw - 48px));
-  aspect-ratio: 1080 / 608;
   align-self: center;
   overflow: hidden;
   border-radius: 24px;
   background: var(--surface-900);
 }
 
-.union-presentation-video video {
+.union-presentation-video { aspect-ratio: 1080 / 608; }
+.dion-presentation-video { aspect-ratio: 2326 / 1224; }
+
+.union-presentation-video video,
+.dion-presentation-video video {
   width: 100%;
   height: 100%;
   display: block;
@@ -3431,6 +3492,10 @@ h3 {
 }
 
 @media (max-width: 1100px) {
+  .dion-back-link {
+    display: block;
+  }
+
   .side-menu,
   .experience-aside { display: none; }
 
@@ -3441,6 +3506,13 @@ h3 {
 }
 
 @media (max-width: 760px) {
+  .dion-mobile-gallery {
+    width: min(100%, 300px);
+    align-self: center;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
   .internship-case-page .hero-title {
     font-size: 36px;
     line-height: 1.08;
