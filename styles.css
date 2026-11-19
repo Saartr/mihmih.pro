@@ -229,7 +229,7 @@ img {
   font-weight: 700;
   letter-spacing: 6px;
   white-space: nowrap;
-  animation: hero-title-type 1300ms steps(14, end) 240ms forwards;
+  animation: hero-title-type 1300ms steps(15, end) 240ms forwards;
 }
 
 .hero-caret {
@@ -240,18 +240,50 @@ img {
   animation: hero-caret-blink 900ms steps(1, end) 1540ms infinite;
 }
 
+.home-page .hero-heading {
+  --hero-title-spacing: clamp(1px, 0.6vw, 6px);
+  font-size: clamp(24px, 7.4vw, 57px);
+}
+
+.home-page .hero-title {
+  font-size: inherit;
+  letter-spacing: var(--hero-title-spacing);
+}
+
+.home-page .hero-caret {
+  height: 1.3em;
+}
+
 .hero-dragger {
   --hero-pointer-scale: 1;
+  --hero-drag-distance: calc(15ch + 15 * var(--hero-title-spacing) - 50px);
   position: absolute;
-  left: 63px;
-  top: 80px;
-  width: 224px;
-  height: 94px;
+  left: calc(100% + 12px);
+  top: calc(50% + 5px);
+  width: 0;
+  height: 0;
   pointer-events: none;
   opacity: 0;
-  transform: translate(0, 0) scale(var(--hero-pointer-scale, 1));
+  transform: scale(var(--hero-pointer-scale));
   transform-origin: top left;
   animation: hero-dragger-move 10000ms cubic-bezier(0.76, 0, 0.24, 1) 1850ms forwards;
+}
+
+@media (max-width: 860px) {
+  .home-page .hero-heading {
+    font-size: clamp(20px, 6.6vw, 57px);
+  }
+
+  .hero-dragger {
+    --hero-pointer-scale: 0.68;
+    left: calc(100% + 8px);
+    top: calc(50% + 3px);
+  }
+
+  .hero-dragger .hero-avatar-badge {
+    left: auto;
+    right: 100%;
+  }
 }
 
 .hero-year {
@@ -326,8 +358,8 @@ img {
   position: absolute;
   left: 43px;
   top: 2px;
-  width: 181px;
-  height: 70px;
+  width: 0;
+  height: 0;
   pointer-events: none;
   opacity: 1;
   transform: none;
@@ -394,6 +426,26 @@ img {
   animation: hero-about-in 560ms ease-out forwards;
 }
 
+.hero-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-contact .hero-project-link {
+  align-self: flex-start;
+  gap: 10px;
+  padding-inline: 14px;
+  background: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.hero-contact .hero-project-link:hover,
+.hero-contact .hero-project-link:focus-visible {
+  background: var(--fg);
+}
+
 .text-highlight {
   background: var(--white);
   color: var(--black);
@@ -439,7 +491,7 @@ img {
 }
 
 @keyframes hero-title-type {
-  to { max-width: 720px; }
+  to { max-width: calc(15ch + 15 * var(--hero-title-spacing, 6px)); }
 }
 
 @keyframes hero-caret-blink {
@@ -465,42 +517,38 @@ img {
 @keyframes hero-dragger-move {
   0% {
     opacity: 0;
-    transform: translate(0, 0) scale(var(--hero-pointer-scale));
+    transform: translateX(calc(-1 * var(--hero-drag-distance))) scale(var(--hero-pointer-scale));
   }
 
-  5% {
-    opacity: 1;
-    transform: translate(0, 0) scale(var(--hero-pointer-scale));
-  }
-
+  5%,
   28% {
     opacity: 1;
-    transform: translate(0, 0) scale(var(--hero-pointer-scale));
+    transform: translateX(calc(-1 * var(--hero-drag-distance))) scale(var(--hero-pointer-scale));
   }
 
   46% {
     opacity: 1;
-    transform: translate(410px, -18px) scale(var(--hero-pointer-scale));
+    transform: translate(calc(-0.26 * var(--hero-drag-distance)), -18px) scale(var(--hero-pointer-scale));
   }
 
   62% {
     opacity: 1;
-    transform: translate(-28px, 34px) scale(var(--hero-pointer-scale));
+    transform: translate(calc(-1.05 * var(--hero-drag-distance)), 34px) scale(var(--hero-pointer-scale));
   }
 
   80% {
     opacity: 1;
-    transform: translate(414px, 24px) scale(var(--hero-pointer-scale));
+    transform: translate(calc(-0.25 * var(--hero-drag-distance)), 24px) scale(var(--hero-pointer-scale));
   }
 
   92% {
     opacity: 1;
-    transform: translate(552px, -6px) scale(var(--hero-pointer-scale));
+    transform: translate(-28px, 8px) scale(var(--hero-pointer-scale));
   }
 
   100% {
     opacity: 1;
-    transform: translate(530px, -22px) scale(var(--hero-pointer-scale));
+    transform: scale(var(--hero-pointer-scale));
   }
 }
 
@@ -550,6 +598,10 @@ img {
 
   .hero-title {
     max-width: none;
+  }
+
+  .hero-dragger {
+    transform: scale(var(--hero-pointer-scale));
   }
 
   .hero-year-tag {
