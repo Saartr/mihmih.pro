@@ -1,5 +1,5 @@
 ﻿(() => {
-  const firstScreenAssets = Array.from(document.querySelectorAll('.hero img'));
+  const firstScreenAssets = Array.from(document.querySelectorAll('.hero img:not(.hero-picks img)'));
   const sideMenu = document.querySelector('.side-menu');
   const menuLinks = Array.from(document.querySelectorAll('[data-menu-link]'));
   const menuSections = menuLinks
@@ -10,7 +10,6 @@
     .filter((item) => item.section);
   const menuStartSection = menuSections[0]?.section || document.querySelector('.experience-section');
   const projectsSection = document.getElementById('projects');
-  const projectMetas = Array.from(document.querySelectorAll('.project-side-meta'));
   const lightbox = document.querySelector('[data-lightbox]');
   const lightboxImage = document.querySelector('[data-lightbox-image]');
   const lightboxPrev = document.querySelector('[data-lightbox-prev]');
@@ -28,6 +27,35 @@
   const experienceTimelineTrigger = document.querySelector('[data-experience-timeline-trigger]');
   const percentCounters = Array.from(document.querySelectorAll('[data-count-percent]'));
   const aboutSidePhoto = document.querySelector('.about-side-photo');
+
+  const inlineVideo = document.querySelector('video[data-play-in-view]');
+  if (inlineVideo && 'IntersectionObserver' in window) {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let inView = false;
+    let pausedByViewer = false;
+
+    const syncPlayback = () => {
+      if (!inView || document.hidden || reducedMotion.matches) {
+        inlineVideo.pause();
+      } else if (!pausedByViewer && inlineVideo.paused) {
+        // Native controls remain available if the browser blocks automatic playback.
+        inlineVideo.play().catch(() => {});
+      }
+    };
+
+    inlineVideo.addEventListener('pause', () => {
+      if (inView && !document.hidden && !reducedMotion.matches) pausedByViewer = true;
+    });
+    inlineVideo.addEventListener('play', () => { pausedByViewer = false; });
+
+    const observer = new IntersectionObserver(([entry]) => {
+      inView = entry.intersectionRatio >= 0.35;
+      syncPlayback();
+    }, { threshold: 0.35 });
+    observer.observe(inlineVideo);
+    document.addEventListener('visibilitychange', syncPlayback);
+    reducedMotion.addEventListener('change', syncPlayback);
+  }
 
   const waitForImage = (image) => {
     if (image.complete) {
@@ -358,10 +386,12 @@
       : 56;
 
     const isPageBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    // On tall screens the short publications section can fit above the midpoint.
+    const activeLine = projectsSection ? Math.min(window.innerHeight * 0.45, 240) : window.innerHeight * 0.45;
     const active = isPageBottom
       ? menuSections.at(-1)
       : menuSections
-      .filter(({ section }) => section.getBoundingClientRect().top <= window.innerHeight * 0.45)
+      .filter(({ section }) => section.getBoundingClientRect().top <= activeLine)
       .at(-1) || menuSections[0];
 
     menuLinks.forEach((link) => {
@@ -382,45 +412,7 @@
     }
   };
 
-  const updateProjectMetas = () => {
-    projectMetas.forEach((meta) => {
-      const section = meta.closest('.project-entry') || meta.closest('.section.project');
-      const copy = section?.querySelector('.project-card-copy, .project-copy, .project-card h3');
-      const nextSection = section?.nextElementSibling?.classList.contains('project')
-        ? section.nextElementSibling
-        : null;
-
-      if (!section || !copy || !nextSection) return;
-
-      const fixedTop = parseFloat(getComputedStyle(meta).getPropertyValue('--project-side-meta-fixed-top')) || 70;
-      const sectionTop = section.getBoundingClientRect().top + window.scrollY;
-      const startTop = copy.getBoundingClientRect().top + window.scrollY;
-      const nextTop = nextSection.getBoundingClientRect().top + window.scrollY;
-      const metaHeight = meta.offsetHeight;
-      const stopOffset = parseFloat(meta.dataset.stopOffset || '160');
-      const fixedStart = startTop - fixedTop;
-      const fixedEnd = nextTop - fixedTop - metaHeight - stopOffset;
-
-      meta.style.top = `${Math.round(startTop - sectionTop)}px`;
-
-      if (window.scrollY >= fixedEnd) {
-        meta.classList.remove('is-fixed');
-        meta.style.top = `${Math.round(nextTop - sectionTop - metaHeight - stopOffset)}px`;
-        return;
-      }
-
-      if (window.scrollY >= fixedStart) {
-        meta.classList.add('is-fixed');
-        meta.style.removeProperty('top');
-        return;
-      }
-
-      meta.classList.remove('is-fixed');
-    });
-  };
-
   updateSideMenu();
-  updateProjectMetas();
   let lastScrollY = window.scrollY;
   let lastScrollTime = performance.now();
   let aboutPhotoSlowdownTimer = null;
@@ -472,11 +464,8 @@
   };
 
   window.addEventListener('scroll', updateSideMenu, { passive: true });
-  window.addEventListener('scroll', updateProjectMetas, { passive: true });
   window.addEventListener('scroll', updateAboutPhotoSpin, { passive: true });
   window.addEventListener('resize', updateSideMenu);
-  window.addEventListener('resize', updateProjectMetas);
-  window.addEventListener('load', updateProjectMetas);
 
   const open = (image) => {
     if (!lightbox || !lightboxImage) return;
@@ -528,14 +517,6 @@
     trigger.addEventListener('pointerenter', () => setLightboxCursor('is-zoom-in'));
     trigger.addEventListener('pointerleave', () => setLightboxCursor(null));
     trigger.addEventListener('click', () => open(image));
-  });
-
-  document.querySelectorAll('.project-overlay-figma').forEach((link) => {
-    link.addEventListener('pointerenter', () => setLightboxCursor(null));
-    link.addEventListener('pointerleave', () => {
-      if (link.closest('.project-lightbox-preview')) setLightboxCursor('is-zoom-in');
-    });
-    link.addEventListener('click', (event) => event.stopPropagation());
   });
 
   closeButton?.addEventListener('click', close);

@@ -8,6 +8,7 @@ The project is plain HTML, CSS, and JavaScript without a build step. It includes
 
 ```text
 index.html       # Main CV and portfolio page
+setkit.html      # Setkit product and manufacturing case study
 union.html       # Union case study
 devim.html       # AsianControl / Devim case study
 internship.html  # NOTA design internship case study
@@ -17,6 +18,7 @@ enter.html       # Access-code screen for private case links
 ## Core Files
 
 ```text
+setkit.css          # Setkit case layout and kit size selector
 styles.css          # Main layout, visual system, responsive styles, animations
 portfolio.js        # Main interactions: cursor, lightbox, sticky nav, reveals
 project-access.css  # Access screen styles

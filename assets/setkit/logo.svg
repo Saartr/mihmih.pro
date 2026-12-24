@@ -1,0 +1,40 @@
+<svg width="140" height="110" viewBox="0 0 140 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<title>Setkit / Сеткит</title>
+<style>
+  @media (prefers-color-scheme: dark) {
+    .letters { fill: #F1F3F6; }
+  }
+</style>
+<g clip-path="url(#clip0_26_430)">
+<rect x="35" y="100" width="90" height="10" fill="#55FA65"/>
+<rect x="115" y="-4.37114e-07" width="10" height="110" fill="#55FA65"/>
+<rect x="13" width="112" height="10" fill="#55FA65"/>
+<path d="M10 0H36.6667V10H10V0Z" class="letters" fill="#2B2B2B"/>
+<path d="M0 40H30V50H0V40Z" class="letters" fill="#2B2B2B"/>
+<path d="M30 30H40V40H30V30Z" class="letters" fill="#2B2B2B"/>
+<path d="M0 10H10V20H0V10Z" class="letters" fill="#2B2B2B"/>
+<path d="M10 20H30V30H10V20Z" class="letters" fill="#2B2B2B"/>
+<path d="M50 0H90V10H50V0Z" class="letters" fill="#2B2B2B"/>
+<path d="M60 0L60 50H50L50 0H60Z" class="letters" fill="#2B2B2B"/>
+<path d="M50 40H90V50H50L50 40Z" class="letters" fill="#2B2B2B"/>
+<path d="M50 20H76.6667V30H50V20Z" class="letters" fill="#2B2B2B"/>
+<path d="M100 4.37114e-07H140V10H100V4.37114e-07Z" class="letters" fill="#2B2B2B"/>
+<path d="M125 4.37114e-07V50H115L115 0L125 4.37114e-07Z" class="letters" fill="#2B2B2B"/>
+<path d="M10 60L10 110H0L2.18557e-06 60L10 60Z" class="letters" fill="#2E2E2E"/>
+<path d="M10 80H20V90H10V80Z" class="letters" fill="#2E2E2E"/>
+<path d="M20 70H30V80H20V70Z" class="letters" fill="#2E2E2E"/>
+<path d="M30 60H40V70H30V60Z" class="letters" fill="#2E2E2E"/>
+<path d="M20 90H30V100H20V90Z" class="letters" fill="#2E2E2E"/>
+<path d="M30 100H40V110H30V100Z" class="letters" fill="#2E2E2E"/>
+<path d="M56.6667 60H83.3333V70H56.6667V60Z" class="letters" fill="#2E2E2E"/>
+<path d="M56.6667 100H83.3333V110H56.6667V100Z" class="letters" fill="#2E2E2E"/>
+<path d="M75 60V110H65L65 60L75 60Z" class="letters" fill="#2E2E2E"/>
+<path d="M100 60H140V70H100V60Z" class="letters" fill="#2E2E2E"/>
+<path d="M125 60V110H115L115 60L125 60Z" class="letters" fill="#2E2E2E"/>
+</g>
+<defs>
+<clipPath id="clip0_26_430">
+<rect width="140" height="110" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,244 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setkit — как я запустил производство органайзеров для проводов · Михаил Скворцов</title>
+  <meta name="description" content="Личный проект Михаила Скворцова. Как мы спроектировали модульные крепления под стол, наладили 3D-печать и запустили продажи на Ozon.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/fonts/mono.css">
+  <link rel="stylesheet" href="assets/fonts/golos.css">
+  <link rel="stylesheet" href="styles.css?v=20261224-4">
+  <link rel="stylesheet" href="setkit.css?v=20261224-4">
+  <script src="portfolio.js?v=20261224-4" defer></script>
+</head>
+<body class="setkit-case">
+  <div class="cursor-dot" data-cursor aria-hidden="true"></div>
+  <nav class="side-menu" aria-label="Разделы кейса">
+    <div class="side-menu-links">
+      <a class="side-menu-link" href="#product" data-menu-link="product">Продукт</a>
+      <a class="side-menu-link" href="#kits" data-menu-link="kits">Наборы</a>
+      <a class="side-menu-link" href="#design" data-menu-link="design">Сайт</a>
+      <a class="side-menu-link" href="#making" data-menu-link="making">Печать</a>
+      <a class="side-menu-link" href="#launch" data-menu-link="launch">Ozon</a>
+      <a class="side-menu-link" href="#sales" data-menu-link="sales">Продажи</a>
+      <a class="side-menu-link" href="#reviews" data-menu-link="reviews">Отзывы</a>
+      <a class="side-menu-link" href="#next" data-menu-link="next">Setkit 30</a>
+    </div>
+    <a class="side-menu-top" href="#top">наверх ↑</a>
+    <a class="side-menu-back" href="index.html#projects">← Назад</a>
+  </nav>
+
+  <main class="page case-page" id="top">
+    <header class="intro hero">
+      <div class="case-byline">
+        <a href="index.html#projects">← К проектам</a>
+        <span>Личный проект · 2026</span>
+      </div>
+      <div class="hero-heading hero-heading-case">
+        <h1 class="hero-title">Setkit<span class="hero-caret hero-caret-inline" aria-hidden="true"></span></h1>
+      </div>
+      <p class="case-lead">Как я запустил производство органайзеров для проводов и получил первые заказы на Ozon</p>
+      <figure class="setkit-hero">
+        <img src="assets/setkit/layout-l.webp" width="3200" height="2000" fetchpriority="high" alt="Набор Setkit L под столешницей, вид строго снизу. На сетке закреплены блоки питания, сетевой фильтр и провода">
+      </figure>
+      <p>Люблю возиться со своим рабочим местом. Менять монитор — одно удовольствие, пока не заглянешь под стол. Как вытащить один кабель из туго стянутого пучка, не трогая остальные?</p>
+      <p>С этой задачей я работаю в Setkit. Это мой личный проект, в котором я совмещаю роли директора продукта и дизайнера. Сам проектирую крепления, печатаю образцы, считаю себестоимость и решаю, что положить в коробку. Вместе с коллегой мы запустили продажи на Ozon.</p>
+      <dl class="setkit-facts" aria-label="Setkit в цифрах">
+        <div><dt>Печать набора S</dt><dd>5–6 <span>ч</span></dd></div>
+        <div><dt>Материалы и упаковка набора S на шурупах</dt><dd>≈109 <span>₽</span></dd></div>
+        <div><dt>Заказов на Ozon за первую неделю</dt><dd>10</dd></div>
+      </dl>
+    </header>
+
+    <section class="section" id="product">
+      <h2>Как заменить один кабель</h2>
+      <div class="setkit-split">
+        <div class="setkit-copy">
+          <p>Я сравнил готовые решения. В лоток удобно сложить удлинитель и блоки питания. В модульных системах можно ещё и развести провода по разным маршрутам. Для Setkit я выбрал второй подход.</p>
+          <p>Основой первой версии стала сетка openGrid Lite с шагом 28&nbsp;мм. Из одинаковых плиток можно собрать поле нужной формы, обойти раму стола и оставить свободное место под новые устройства.</p>
+          <p>Для фильтра мы сделали свою площадку. Резьбовая вставка фиксирует её в ячейке, через проушины проходит лента-липучка. Так одно крепление подходит и для узкого блока питания, и для широкого фильтра.</p>
+          <p>Провод укладывается в отдельные открытые каналы. Его можно вынуть, а сами каналы переставить в соседние ячейки.</p>
+        </div>
+        <figure>
+          <video class="setkit-portrait" data-play-in-view muted playsinline loop controls preload="none"
+                 src="assets/setkit/assembly.mp4" poster="assets/setkit/mount.webp" width="810" height="1440"
+                 aria-label="Сборка Setkit L под столом, крепление устройств и укладка проводов">
+            <a href="assets/setkit/assembly.mp4">Посмотреть сборку Setkit L</a>
+          </video>
+          <figcaption>Сборка Setkit L под столом</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kits">
+      <h2>Что положить в коробку</h2>
+      <p class="case-lead">Сколько креплений нужно для одного сетевого фильтра? А если рядом стоят роутер и USB-хаб?</p>
+      <p>Чтобы проверить состав наборов, я разложил устройства на сетке в Blender и посчитал точки крепления. Для одного фильтра достаточно двух лент и четырёх площадок. Для четырёх устройств нужно уже шестнадцать площадок, хотя площадь сетки увеличилась всего вдвое.</p>
+      <p>Так появились три размера. Переключите набор, чтобы сравнить раскладки.</p>
+
+      <fieldset class="kit-selector">
+        <legend>Размер набора</legend>
+        <input type="radio" name="kit" id="kit-s" aria-label="S, стартовый">
+        <label for="kit-s">S</label>
+        <figure class="kit-layout">
+          <img loading="lazy" src="assets/setkit/kit-s.webp" width="1600" height="1000" alt="Две плитки, сетевой фильтр и запас провода над ним">
+          <figcaption>
+            <strong>Стартовый · 33,6 × 22,4 см</strong>
+            <span>Сетевой фильтр и запас кабеля. Можно закрепить на шурупах или на ленте 3M.</span>
+            <span>2 плитки · 6 каналов · 4 площадки под липучку</span>
+          </figcaption>
+        </figure>
+        <input type="radio" name="kit" id="kit-m" aria-label="M, базовый" checked>
+        <label for="kit-m">M</label>
+        <figure class="kit-layout">
+          <img loading="lazy" src="assets/setkit/kit-m.webp" width="1600" height="1000" alt="На четырёх плитках размещены блок питания, USB-хаб, сетевой фильтр и роутер">
+          <figcaption>
+            <strong>Базовый · 67,2 × 22,4 см</strong>
+            <span>К фильтру добавились блок питания, USB-хаб и роутер. Все четыре устройства помещаются в один ряд плиток.</span>
+            <span>4 плитки · 12 каналов · 16 площадок под липучку</span>
+          </figcaption>
+        </figure>
+        <input type="radio" name="kit" id="kit-l" aria-label="L, расширенный">
+        <label for="kit-l">L</label>
+        <figure class="kit-layout">
+          <img loading="lazy" src="assets/setkit/kit-l.webp" width="1600" height="1000" alt="На шести плитках два блока питания, хаб, фильтр и роутер. Запас кабеля уложен в центре">
+          <figcaption>
+            <strong>Расширенный · 67,2 × 33,6 см</strong>
+            <span>Для второго блока питания и лишней длины проводов развернули плитки и собрали их в два ряда. Ширина осталась прежней.</span>
+            <span>6 плиток · 18 каналов · 20 площадок под липучку</span>
+          </figcaption>
+        </figure>
+      </fieldset>
+    </section>
+
+    <section class="section" id="design">
+      <h2>Как выбрать набор на сайте</h2>
+      <p>В первом конфигураторе я предложил человеку самому спроектировать раскладку. Вводишь размеры свободного места под столом, редактор подбирает плитки. Дальше можно расставить держатели, поменять цвет деталей и посмотреть список всего, что понадобится для сборки.</p>
+      <figure>
+        <button class="project-lightbox-preview setkit-zoom" type="button" aria-label="Увеличить интерфейс конфигуратора">
+          <img loading="lazy" data-lightbox-trigger src="assets/setkit/configurator.png" width="1200" height="800" alt="Первый редактор Setkit. Размеры рабочей области, сетка и инструменты для размещения деталей">
+        </button>
+        <figcaption>Первая версия редактора для openGrid Lite. Раскладка сохраняется в браузере.</figcaption>
+      </figure>
+      <p>Но зачем изучать весь каталог, если нужно закрепить один удлинитель? На сайте я разделил два сценария. Для обычного стола можно сравнить готовые наборы и перейти на Ozon. Для сложной конфигурации — посмотреть примеры, подобрать цвета и обсудить размеры с нами.</p>
+      <figure>
+        <div class="setkit-custom">
+          <img loading="lazy" src="assets/setkit/custom.webp" width="2368" height="904" alt="Чёрная Г-образная сетка с зелёными креплениями под столом, вид снизу">
+        </div>
+        <figcaption>Пример индивидуальной раскладки. Семь плиток огибают раму стола. На сайте можно отдельно менять цвет сетки и креплений.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="making">
+      <h2>Сколько стоит напечатать набор</h2>
+      <p class="case-lead">На стартовый набор у меня уходит примерно 5–6 часов печати. Четыре таких заказа занимают один принтер почти на сутки.</p>
+      <p>Я печатаю детали из PETG на двух принтерах. Для каждой детали подготовил файл с настройками печати, проверил, сколько штук помещается на пластине, и примерил готовые образцы на сетке.</p>
+      <p>В стартовом наборе на шурупах около 106&nbsp;г пластика. При закупочной цене 680&nbsp;₽ за килограмм это примерно 72&nbsp;₽. Ещё около 37&nbsp;₽ уходят на коробку, упаковку, шурупы и липучку.</p>
+      <p>Итого около 109&nbsp;₽ на материалы и упаковку. Чтобы понять, сколько я могу потратить на рекламу, я сверил первые выкупы с начислениями Ozon. Из цены продажи вычел комиссию, эквайринг, доставку, материалы, налог и резерв на возвраты. Из остатка ещё надо покрыть электричество, износ принтеров, брак и свою работу.</p>
+      <p>Проверил цену и со стороны покупателя. Детали продаются ещё и отдельно. 16 декабря 2026 года на Ozon набор S на шурупах стоил 1&nbsp;322&nbsp;₽. Целые упаковки сеток, каналов и соединителей обошлись бы в 1&nbsp;496&nbsp;₽. При этом из восьми соединителей понадобились бы четыре, а в корзине всё ещё не было бы площадок, липучки и шурупов.</p>
+    </section>
+
+    <section class="section" id="launch">
+      <h2>От 3D-модели до карточки Ozon</h2>
+      <p>На обложке важно показать, что помещается под столом. Внутри карточки — что именно приедет покупателю. Блоки питания и роутер помогают понять масштаб, а в коробке лежат только детали для монтажа.</p>
+      <p>Мы использовали модели для печати в сценах Blender. Для каждого набора собрали свою раскладку, показали монтаж по шагам и повторили в рендере укладку деталей в коробку. Подписи и выноски я собрал в Figma.</p>
+      <figure>
+        <div class="setkit-cards">
+          <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить обложку набора L">
+            <img loading="lazy" data-lightbox-trigger src="assets/setkit/cover.webp" width="1020" height="1360" alt="Обложка набора L с размерами и подписями деталей">
+          </button>
+          <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить инструкцию по сборке">
+            <img loading="lazy" data-lightbox-trigger src="assets/setkit/assembly.webp" width="1020" height="1360" alt="Пошаговая инструкция по сборке набора Setkit">
+          </button>
+          <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить рендер комплекта в коробке">
+            <img loading="lazy" data-lightbox-trigger src="assets/setkit/box.webp" width="1020" height="1360" alt="Укладка плиток и креплений Setkit L в коробку">
+          </button>
+        </div>
+        <figcaption>Три слайда из карточки L. Нажмите на любой, чтобы рассмотреть детали.</figcaption>
+      </figure>
+      <p>Первые заказы мы собирали и отгружали сами. Для всех размеров выбрали одну коробку. Плитки складываем стопкой, на верхней закрепляем каналы и площадки. Чтобы не проверять кабинет продавца вручную, я настроил Telegram-бота с уведомлениями о заказах и отменах.</p>
+    </section>
+
+    <section class="section" id="sales">
+      <h2>Что показали первые продажи</h2>
+      <p class="case-lead">За первую неделю, с 7 по 13 декабря 2026 года, на Ozon оформили 10 заказов. Из готовых наборов тогда продавали только S в двух вариантах крепления.</p>
+      <p>В поиске Ozon доля переходов на карточку набора с лентой была почти вдвое выше, чем на карточку набора с шурупами. Можно было решить, что люди предпочитают обходиться без сверления. Я посмотрел, что именно они вводили в поиск.</p>
+      <figure class="setkit-report">
+        <table>
+          <caption>Доля переходов из поиска в карточку</caption>
+          <thead>
+            <tr><th scope="col">Запросы</th><th scope="col">Шурупы</th><th scope="col">Лента 3M</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Все</th><td>3,47%</td><td>6,83%</td></tr>
+            <tr><th scope="row">Без названия бренда</th><td>≈3,22%</td><td>≈3,39%</td></tr>
+          </tbody>
+        </table>
+        <figcaption>Поиск Ozon за 15 ноября — 14 декабря 2026 года. Во второй строке мой расчёт по запросам без упоминания Setkit.</figcaption>
+      </figure>
+      <p>Около 15 из 28 переходов на вариант с лентой пришли от людей, которые уже искали Setkit. Если убрать брендовые запросы, разрыв сокращается с 3,36 до 0,17 процентного пункта. Данных слишком мало, чтобы выбрать способ крепления за покупателей.</p>
+      <p>В рекламных отчётах за тот же период я нашёл ещё одну ловушку. Из пяти заказов S на шурупах, которые Ozon связал с рекламой, четыре попали сразу в два отчёта — по оплате за клик и за заказ. Если сложить строки, получится девять заказов. В расчёте я учёл все расходы, а каждый заказ посчитал один раз.</p>
+      <p>Оба варианта S оставили в продаже. 15 декабря добавили M и L. Для M я отдельно запустил тест продвижения и сравниваю расходы на заказ с тем, сколько остаётся после выкупа.</p>
+      <p>Следующий эксперимент — доставка со склада Ozon. Для пробной поставки мы подготовили маркировку на пять наборов S и пять M. Хочу проверить, как изменятся сроки доставки и сколько будет оставаться с каждого выкупа.</p>
+    </section>
+
+    <section class="section" id="reviews">
+      <h2>Реальные отзывы покупателей Setkit</h2>
+      <figure>
+        <div class="review-media review-desk">
+          <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить фото готовой установки под столом">
+            <img loading="lazy" data-lightbox-trigger src="assets/setkit/review-desk.webp" width="1736" height="1302" alt="Набор Setkit L под деревянной столешницей. На сетке закреплены удлинитель, провода и зарядное устройство">
+          </button>
+          <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить фото монтажа набора L">
+            <img loading="lazy" data-lightbox-trigger src="assets/setkit/review-setup.webp" width="1248" height="936" alt="Г-образная раскладка плиток на перевёрнутой столешнице в процессе установки">
+          </button>
+          <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить фото крепления зарядного устройства">
+            <img loading="lazy" data-lightbox-trigger src="assets/setkit/review-charger.webp" width="1449" height="1087" alt="Зарядное устройство для аккумулятора шуруповёрта закреплено на сетке двумя лентами">
+          </button>
+        </div>
+        <figcaption><strong>Фото из отзыва на Ozon о наборе L.</strong> Покупатель собрал сетку буквой Г и закрепил под столом удлинитель и зарядное устройство для шуруповёрта.</figcaption>
+      </figure>
+      <figure>
+        <div class="review-media review-cabinet">
+          <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить кадр до установки Setkit">
+            <img loading="lazy" data-lightbox-trigger src="assets/setkit/review-before.webp" width="720" height="1280" alt="До установки Setkit провода лежат на полке тумбы и свисают до пола">
+          </button>
+          <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить кадр после установки Setkit">
+            <img loading="lazy" data-lightbox-trigger src="assets/setkit/review-after.webp" width="720" height="1280" alt="После установки Setkit провода закреплены под верхней панелью тумбы, полка свободна">
+          </button>
+        </div>
+        <figcaption><strong>Кадры из видеоотзыва покупателя.</strong> Одна и та же тумба до и после установки Setkit. Провода и блоки питания теперь закреплены под верхней панелью.</figcaption>
+        <a class="review-video" href="assets/setkit/review-cabinet.mp4" target="_blank" rel="noopener">Смотреть видеоотзыв · 13 с <span aria-hidden="true">↗</span></a>
+      </figure>
+    </section>
+
+    <section class="section" id="next">
+      <h2>Следующая версия — Setkit 30</h2>
+      <p>В наборах S, M и L по-прежнему используется openGrid Lite. Для следующей версии я разрабатываю в Fusion и SolidCraft собственную сетку с шагом 30&nbsp;мм и крепления к ней. Хочу, чтобы под нагрузкой сетка прогибалась меньше, чем Lite, а печаталась быстрее, чем более массивная openGrid Full. Подал заявки на две полезные модели — сетку и соединитель — и на регистрацию товарного знака Setkit.</p>
+      <p>В 14-й версии клипса для провода перестала люфтить. Я мог легко вставить её пальцами, но она так же легко выскакивала. В следующей версии изменил угол лапок с 5° до 6° и увеличил выступ зубца с 0,83 до 0,90&nbsp;мм.</p>
+      <figure>
+        <button type="button" class="project-lightbox-preview setkit-zoom" aria-label="Увеличить схему клипсы Setkit 30">
+          <img loading="lazy" data-lightbox-trigger src="assets/setkit/clip.png" width="1537" height="1293" alt="Сечение клипсы Setkit 30. Оранжевым выделены точки контакта с сеткой и столешницей">
+        </button>
+        <figcaption>Рабочий эскиз клипсы для версии 15. Лапка упирается в столешницу и зацепляется за паз в сетке.</figcaption>
+      </figure>
+      <p>На следующей печати проверю, держится ли клипса в ячейке, когда вытаскиваешь провод. Хочется, чтобы в руке остался только кабель.</p>
+      <div class="project-actions">
+        <a class="project-button" href="https://set-kit.ru/" target="_blank" rel="noopener">
+          <img class="inline-icon" src="assets/project-icon-link.svg" width="24" height="24" alt="">
+          <span>Сайт Setkit</span>
+        </a>
+        <a href="index.html#projects">← К проектам</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" data-lightbox role="dialog" aria-label="Просмотр изображения" aria-hidden="true">
+    <button class="lightbox-close" type="button" data-close aria-label="Закрыть">×</button>
+    <img data-lightbox-image alt="">
+  </div>
+</body>
+</html>

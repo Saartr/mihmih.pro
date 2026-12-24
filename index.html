@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Михаил Скворцов</title>
+  <meta name="description" content="Михаил Скворцов, руководитель отдела проектирования в НОТА и основатель Setkit. Кейсы о продуктовом дизайне, управлении командой и запуске своего производства.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
   <link rel="shortcut icon" href="favicon.ico">
@@ -11,22 +12,23 @@
   <link rel="manifest" href="site.webmanifest">
   <script>document.documentElement.classList.add('is-first-screen-loading');</script>
   <!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=108833840', 'ym');
+  <script type="text/javascript">
+    if (location.hostname === "mihmih.pro" || location.hostname === "www.mihmih.pro") {
+      (function(m,e,t,r,i,k,a){
+          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+          m[i].l=1*new Date();
+          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=108833840', 'ym');
 
-    ym(108833840, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<!-- /Yandex.Metrika counter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20260502-73">
-  <script src="portfolio.js?v=20260502-15" defer></script>
+      ym(108833840, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    }
+  </script>
+  <!-- /Yandex.Metrika counter -->
+  <link rel="stylesheet" href="assets/fonts/mono.css">
+  <link rel="stylesheet" href="assets/fonts/golos.css">
+  <link rel="stylesheet" href="styles.css?v=20261224-4">
+  <script src="portfolio.js?v=20261224-4" defer></script>
 </head>
 <body class="home-page">
   <noscript><div><img src="https://mc.yandex.ru/watch/108833840" style="position:absolute; left:-9999px;" alt=""></div></noscript>
@@ -57,23 +59,272 @@
       </div>
 
       <div class="about">
-        <p><span class="text-highlight">Лид продуктового дизайна. Использую AI в проектировании интерфейсов.</span></p>
-        <div class="hero-contact">
-          <p>Сейчас руковожу отделом проектирования в <a href="https://nota.tech" target="_blank" rel="noopener">НОТА</a> (Группа Т1). Связаться можно в <a href="https://t.me/saartr" target="_blank" rel="noopener">Telegram</a>, по телефону <a href="tel:+79818223244">+7 981 822 32 44</a> или <a href="mailto:saartrr@gmail.com">saartrr@gmail.com</a>.</p>
+        <p><span class="text-highlight">Лид продуктового дизайна и&nbsp;основатель&nbsp;Setkit.</span></p>
+        <p class="hero-summary">Руковожу отделом проектирования в&nbsp;<a href="https://nota.tech" target="_blank" rel="noopener">НОТА</a> (Группа&nbsp;Т1). Вместе с&nbsp;коллегой выпускаю <a href="setkit.html">Setkit</a> — модульную систему для проводов под столом.</p>
+        <div class="hero-actions">
           <a class="project-button hero-project-link" href="#projects">Посмотреть кейсы <span aria-hidden="true">↓</span></a>
+          <a class="project-button hero-telegram" href="https://t.me/saartr" target="_blank" rel="noopener">Написать в Telegram <span aria-hidden="true">↗</span></a>
         </div>
       </div>
+      <nav class="hero-picks" aria-label="Избранные кейсы">
+        <a href="setkit.html">
+          <span class="pick-cover pick-setkit"><img src="assets/setkit/kit-m.webp" width="1600" height="1000" alt=""></span>
+          <span class="pick-name">Setkit <small>Предметный дизайн</small></span>
+        </a>
+        <a href="union.html">
+          <span class="pick-cover pick-union"><img src="assets/project-union.png" width="1920" height="1257" alt=""></span>
+          <span class="pick-name">Юнион <small>Интерфейсы</small></span>
+        </a>
+      </nav>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <h2>Опыт</h2>
+      <ol class="experience" data-experience-timeline>
+        <li>
+          <img class="timeline-logo" src="assets/timeline-t1.svg" width="79" height="46" alt="">
+          <div class="experience-header">
+            <h3>НОТА · Группа Т1</h3>
+            <span>с 2023</span>
+          </div>
+          <p class="experience-role" data-experience-timeline-trigger>Руководитель отдела проектирования</p>
+          <p>После перезапуска «Юниона» возглавил отдел. Нанимаю и развиваю дизайнеров, отвечаю за общую дизайн-систему нескольких продуктов. Курировал <a href="dion.html">дизайнеров&nbsp;DION</a> и организовал <a href="internship.html">трёхмесячную стажировку</a> для 10 начинающих дизайнеров.</p>
+        </li>
+        <li>
+          <img class="timeline-logo timeline-setkit" src="assets/setkit/logo.svg" width="46" height="36" alt="">
+          <div class="experience-header">
+            <h3><a href="setkit.html">Setkit</a> · Личный проект</h3>
+            <span>с 2026</span>
+          </div>
+          <p class="experience-role">Основатель и директор продукта</p>
+          <p>Запустил производство модульных органайзеров для проводов. Отвечаю за конструкцию, комплектацию, себестоимость и продажи. За первую неделю на Ozon мы получили 10 заказов.</p>
+        </li>
+        <li>
+          <img class="timeline-logo" src="assets/timeline-union.svg" width="122" height="49" alt="">
+          <div class="experience-header">
+            <h3>Иннотех · Группа Т1</h3>
+            <span>2022 — 2023</span>
+          </div>
+          <p class="experience-role">Ведущий дизайнер продукта «Юнион»</p>
+          <p>Провёл аудит и <a href="union.html">редизайн системы подбора персонала</a>. Вместе с разработчиками связал библиотеку компонентов в Figma со Storybook. После перезапуска пользователи тратили на основные сценарии на 30% меньше времени, а команда стала выпускать изменения на 25–35% быстрее.</p>
+        </li>
+        <li>
+          <img class="timeline-logo" src="assets/timeline-monopoly.svg" width="226" height="56" alt="">
+          <div class="experience-header">
+            <h3>ГК «Монополия»</h3>
+            <span>2020 — 2021</span>
+          </div>
+          <p class="experience-role">Senior UX/UI Designer</p>
+          <p>Проектировал интерфейсы для логистов и водителей. Проверял идеи на прототипах и фокус-группах, развивал дизайн-систему платформы грузоперевозок.</p>
+        </li>
+        <li>
+          <img class="timeline-logo" src="assets/timeline-151eye.svg" width="100" height="57" alt="">
+          <div class="experience-header">
+            <h3>F2FGroup</h3>
+            <span>2019</span>
+          </div>
+          <p class="experience-role">Lead UX/UI Designer</p>
+          <p>Спроектировал с нуля интерфейс системы оценки персонала 151eye. Изучил работу HR-специалистов, продумал сценарии оценки и аналитику, собрал дизайн-систему и сопровождал разработку.</p>
+        </li>
+        <li>
+          <img class="timeline-logo" src="assets/timeline-devim.svg" width="65" height="58" alt="">
+          <div class="experience-header">
+            <h3>Devim</h3>
+            <span>2017 — 2019</span>
+          </div>
+          <p class="experience-role">Lead UX/UI Designer</p>
+          <p>Руководил UX/UI-командой в финтехе. Вёл проекты от сбора требований до запуска. Сам проектировал <a href="devim.html">рабочее место трейдера</a>.</p>
+        </li>
+        <li>
+          <div class="experience-header">
+            <h3>MAJOR</h3>
+            <span>2014 — 2017</span>
+          </div>
+          <p class="experience-role">Product Designer</p>
+          <p>Придумывал и проектировал новые функции для автомобильных сервисов.</p>
+        </li>
+        <li>
+          <div class="experience-header">
+            <h3>Фриланс и проектная работа</h3>
+            <span>2009 — 2013</span>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <h2>Проекты и кейсы</h2>
+      <div class="projects-list">
+        <article class="project-entry project-setkit" id="setkit">
+          <div class="project-title">
+            <h3>Setkit</h3>
+            <a href="https://set-kit.ru/" target="_blank" rel="noopener">set-kit.ru ↗</a>
+          </div>
+          <a href="setkit.html" class="project-preview project-preview-setkit" aria-label="Открыть кейс Setkit">
+            <img loading="lazy" src="assets/setkit/kit-l.webp" width="1600" height="1000" alt="Вид снизу на стол с сеткой Setkit, сетевым фильтром и блоками питания">
+          </a>
+          <div class="project-detail">
+            <div class="project-card-copy">
+              <p>Спроектировал модульный органайзер для проводов под столом. Вместе с коллегой мы подобрали состав трёх наборов, наладили 3D-печать и запустили продажи на Ozon.</p>
+              <div class="project-actions">
+                <a class="project-button" href="setkit.html" aria-label="Читать кейс Setkit">Читать кейс <span aria-hidden="true">→</span></a>
+                <span class="project-meta-item">5 минут</span>
+              </div>
+            </div>
+            <p class="project-result"><strong>10</strong>заказов на Ozon за первую неделю</p>
+          </div>
+        </article>
+
+        <article class="project-entry" id="union">
+          <div class="project-title">
+            <h3>Юнион</h3>
+            <a href="https://nota.tech/products/union" target="_blank" rel="noopener">nota.tech ↗</a>
+          </div>
+          <a class="project-preview project-preview-union" href="union.html" aria-label="Открыть кейс «Юнион»">
+            <video data-play-in-view loop muted playsinline preload="none" poster="assets/project-union.png" aria-label="Интерфейс системы подбора персонала «Юнион»">
+              <source src="assets/union-case-presentation.mp4" type="video/mp4">
+            </video>
+          </a>
+          <div class="project-detail">
+            <div class="project-card-copy">
+              <p>Провёл редизайн системы подбора персонала. Вместе с разработчиками связал компоненты в Figma со Storybook. После перезапуска команда стала выпускать изменения на 25–35% быстрее.</p>
+              <div class="project-actions">
+                <a class="project-button" href="union.html" aria-label="Читать кейс Юниона">Читать кейс <span aria-hidden="true">→</span></a>
+                <span class="project-meta-item">5 минут</span>
+              </div>
+            </div>
+            <p class="project-result"><strong>−30%</strong>времени на основные действия в системе</p>
+          </div>
+        </article>
+
+        <article class="project-entry project-entry-internship" id="internship">
+          <div class="project-title">
+            <h3>Стажировка в НОТА</h3>
+            <a href="https://nota.tech/" target="_blank" rel="noopener">nota.tech ↗</a>
+          </div>
+          <a class="project-preview project-preview-internship" href="internship.html" aria-label="Открыть кейс о стажировке">
+            <img loading="lazy" src="assets/project-internship-main.png" width="1536" height="974" alt="Стажировка дизайнеров в НОТА Т1">
+          </a>
+          <div class="project-detail">
+            <div class="project-card-copy">
+              <p>Организовал трёхмесячную стажировку для начинающих дизайнеров. Отобрал участников, составил программу с практическими заданиями и разработал систему оценки навыков.</p>
+              <div class="project-actions">
+                <a class="project-button" href="internship.html" aria-label="Читать кейс о стажировке">Читать кейс <span aria-hidden="true">→</span></a>
+                <span class="project-meta-item">2 минуты</span>
+              </div>
+            </div>
+            <p class="project-result"><strong>10 из 10</strong>стажёров остались работать в компании</p>
+          </div>
+        </article>
+      </div>
+
+      <section class="other-projects" aria-labelledby="more-work">
+        <h3 id="more-work">Другие проекты</h3>
+        <article class="other-project">
+          <a class="other-cover dion-cover" href="dion.html" aria-label="Открыть кейс DION">
+            <img loading="lazy" src="assets/project-dion.png" width="1210" height="1093" alt="DION">
+          </a>
+          <div>
+            <h4><a href="https://diongo.ru/" target="_blank" rel="noopener">DION</a></h4>
+            <p>Курировал команду дизайнеров DION в НОТА. Участвовал в найме, помогал с адаптацией и проводил аттестации.</p>
+            <a class="case-link" href="dion.html" aria-label="Читать кейс DION">Читать кейс →</a>
+          </div>
+        </article>
+        <article class="other-project">
+          <div class="other-cover route-cover">
+            <svg viewBox="0 0 300 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+              <g stroke="#c8d8eb" stroke-width="1.3">
+                <path d="M-5 61 66 66 119 -5M53 195 96 107 175 58 279 69 307 93M82 0 48 109 -6 106M61 21 164 37 215 -8M145 86 205 194M240 67 305 16M255 -5 233 84 294 194M4 175 35 108 118 130 154 112 273 132M102 199 135 137 180 127M208 65 193 111M235 126 197 167 140 151M100 104 122 73 154 83M32 58 14 -5M235 42 307 53"/>
+                <path stroke="white" stroke-width="7" d="M-6 28 59 42 135 53 187 26 301 5M83 200 122 131 166 130 211 89 302 102M-5 141 56 160 147 9M141 195 175 128 165 38 134 -5"/>
+              </g>
+              <path d="M48 124 72 130 118 55 162 62 175 121 211 90 231 93 244 38" stroke="#1565fa" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <g stroke="white" stroke-width="3"><circle cx="48" cy="124" r="13" fill="#1565fa"/><circle cx="244" cy="38" r="13" fill="#15294e"/></g>
+              <g fill="white" text-anchor="middle" font-size="13" font-weight="700"><text x="48" y="129">А</text><text x="244" y="43">Б</text></g>
+              <g transform="translate(125 49) rotate(9)"><rect width="37" height="22" rx="4" fill="white" stroke="#1565fa" stroke-width="2"/><path d="M25 4h6v14h-6zM5 4h17v14H5z" fill="#1565fa"/></g>
+            </svg>
+            <span>Схема маршрута</span>
+          </div>
+          <div>
+            <h4><a href="https://monopoly.online/" target="_blank" rel="noopener">Монополия</a></h4>
+            <p>Проектировал интерфейсы платформы грузоперевозок для логистов и водителей. Проверял прототипы на фокус-группах и развивал дизайн-систему.</p>
+            <button type="button" class="case-link project-lightbox-preview">Посмотреть лендинг
+              <img data-lightbox-trigger hidden loading="lazy" src="assets/project-monopoly.png" width="1058" height="2960" alt="Лендинг платформы грузоперевозок «Монополия»">
+            </button>
+          </div>
+        </article>
+        <article class="other-project">
+          <a class="other-cover trading-cover" href="devim.html" aria-label="Открыть кейс Devim">
+            <img loading="lazy" src="assets/project-devim-trading.png" width="1920" height="948" alt="Рабочее место трейдера">
+          </a>
+          <div>
+            <h4><a href="https://devim.team/" target="_blank" rel="noopener">Devim</a></h4>
+            <p>Руководил UX/UI-командой в финтехе. Работали с МТС, Сбербанком, CashWagon и «До зарплаты». Сам спроектировал рабочее место трейдера.</p>
+            <a class="case-link" href="devim.html" aria-label="Читать кейс Devim">Читать кейс →</a>
+          </div>
+        </article>
+        <article class="other-project">
+          <div class="other-cover skills-cover">
+            <svg viewBox="0 0 300 190" aria-hidden="true" fill="none">
+              <g stroke="#6b7095" stroke-width=".8">
+                <path d="M150 14 216 52 216 128 150 166 84 128 84 52Z M150 33 199.5 61.5 199.5 118.5 150 147 100.5 118.5 100.5 61.5Z M150 52 183 71 183 109 150 128 117 109 117 71Z M150 71 166.5 80.5 166.5 99.5 150 109 133.5 99.5 133.5 80.5Z M150 14V166M84 52 216 128M84 128 216 52"/>
+              </g>
+              <path d="M150 27 188 68 206 122 150 135 91 124 117 71Z" fill="#ffb238" fill-opacity=".12" stroke="#ffb238" stroke-width="2.3"/>
+              <path d="M150 54 209 56 184 110 150 154 120 107 97 59Z" fill="#9d85ff" fill-opacity=".32" stroke="#b09bff" stroke-width="2.3"/>
+              <g fill="#ffb238"><circle cx="150" cy="27" r="3.5"/><circle cx="188" cy="68" r="3.5"/><circle cx="206" cy="122" r="3.5"/><circle cx="150" cy="135" r="3.5"/><circle cx="91" cy="124" r="3.5"/><circle cx="117" cy="71" r="3.5"/></g>
+            </svg>
+            <span>Схема оценки</span>
+          </div>
+          <div>
+            <h4><a href="https://151eye.ru/" target="_blank" rel="noopener">151eye</a></h4>
+            <p>С нуля спроектировал интерфейс системы оценки персонала по голосу. Изучил работу HR-специалистов, продумал сценарии оценки и аналитику, собрал дизайн-систему.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="work-archive" aria-labelledby="archive">
+        <h3 id="archive">Архив</h3>
+        <div class="archive-grid">
+          <figure>
+            <button class="project-lightbox-preview" type="button" aria-label="Увеличить лендинг Studybay">
+              <img data-lightbox-trigger loading="lazy" src="assets/project-landing-studybay.png" width="1640" height="2583" alt="Спецпроект для Studybay">
+            </button>
+            <figcaption>Studybay <a href="https://www.figma.com/design/PEKfFpbCqr4uQBDECIEtw6li/Chatbot-Studybay?node-id=522-285&t=v1cmG1Ur946ffaAP-1" target="_blank" rel="noopener" aria-label="Макет Studybay в Figma">Figma ↗</a></figcaption>
+          </figure>
+          <figure>
+            <button class="project-lightbox-preview" type="button" aria-label="Увеличить лендинг для друзей">
+              <img data-lightbox-trigger loading="lazy" src="assets/project-landing-friends.png" width="1016" height="4096" alt="Лендинг для друзей">
+            </button>
+            <figcaption>Для друзей <a href="https://www.figma.com/design/2zK5uqHVv8Yd46FORNgMbt/Cat--main-?node-id=1-3&t=y6Xm9QvCQwiEzUrL-1" target="_blank" rel="noopener" aria-label="Макет лендинга для друзей в Figma">Figma ↗</a></figcaption>
+          </figure>
+          <figure>
+            <button class="project-lightbox-preview" type="button" aria-label="Увеличить мобильные интерфейсы Devim">
+              <img data-lightbox-trigger loading="lazy" src="assets/project-devim-2.png" width="800" height="600" alt="Мобильные интерфейсы Devim">
+            </button>
+            <figcaption>Devim · Приложение</figcaption>
+          </figure>
+          <figure>
+            <button class="project-lightbox-preview" type="button" aria-label="Увеличить графику Devim">
+              <img data-lightbox-trigger loading="lazy" src="assets/project-devim-1.png" width="800" height="600" alt="Визуальная айдентика Devim">
+            </button>
+            <figcaption>Devim · Графика</figcaption>
+          </figure>
+        </div>
+      </section>
     </section>
 
     <section class="section publications-section" id="publications">
       <h2>Публикации</h2>
       <div class="publications-copy">
-        <p>Пишу статьи про продуктовый дизайн, интерфейсы, Figma, ИИ-инструменты и рабочие процессы.</p>
+        <p>Использую ИИ в проектировании интерфейсов. Пишу о продуктовом дизайне, Figma и рабочих инструментах.</p>
       </div>
       <div class="publications-list">
         <a class="publication-link" href="https://vc.ru/ai/2893522-ispolzovanie-ii-v-figma-dlya-dizaynerov-interfeysev" target="_blank" rel="noopener">
           <span>AI · 2026</span>
           <p>Как дизайнеру начать использовать ИИ в Figma: Codex, Claude, MCP и первые реальные задачи</p>
+        </a>
+        <a class="publication-link" href="https://dtf.ru/hard/4832775-obzor-displeya-trofeo-vision-9-16-dlya-monitoringa-sistemy" target="_blank" rel="noopener">
+          <span>Железо · 2025</span>
+          <p>Самодел. Дисплей для мониторинга</p>
         </a>
         <a class="publication-link" href="https://vc.ru/design/369021-polevoe-issledovanie-interfeisa-prilozhenii-dlya-voditelei-taksi" target="_blank" rel="noopener">
           <span>Дизайн · 2022</span>
@@ -83,310 +334,6 @@
           <span>Дизайн · 2022</span>
           <p>Паника. Уходим с Figma обратно в Sketch</p>
         </a>
-      </div>
-    </section>
-
-    <section class="section experience-section" id="experience">
-      <h2>Опыт</h2>
-      <div class="experience-layout">
-        <aside class="experience-aside" data-experience-timeline aria-hidden="true">
-          <img class="timeline-logo logo-t1" src="assets/timeline-t1.svg" width="79" height="46" alt="">
-          <img class="timeline-logo logo-union" src="assets/timeline-union.svg" width="122" height="49" alt="">
-          <img class="timeline-logo logo-monopoly" src="assets/timeline-monopoly.svg" width="226" height="56" alt="">
-          <img class="timeline-logo logo-151eye" src="assets/timeline-151eye.svg" width="100" height="57" alt="">
-          <img class="timeline-logo logo-devim" src="assets/timeline-devim.svg" width="65" height="58" alt="">
-
-          <span class="timeline-track"></span>
-          <img class="timeline-dot dot-1" src="assets/timeline-dot.svg" width="12" height="12" alt="">
-          <img class="timeline-dot dot-2" src="assets/timeline-dot.svg" width="12" height="12" alt="">
-          <img class="timeline-dot dot-3" src="assets/timeline-dot.svg" width="12" height="12" alt="">
-          <img class="timeline-dot dot-4" src="assets/timeline-dot.svg" width="12" height="12" alt="">
-          <img class="timeline-dot dot-5" src="assets/timeline-dot.svg" width="12" height="12" alt="">
-          <img class="timeline-dot dot-6" src="assets/timeline-dot.svg" width="12" height="12" alt="">
-          <img class="timeline-dot dot-7" src="assets/timeline-dot.svg" width="12" height="12" alt="">
-        </aside>
-        <ul class="experience">
-          <li>
-            <p class="experience-role">Руководитель отдела проектирования | Т1 | 2023 — *</p>
-            <p data-experience-timeline-trigger>По итогам успешной работы в продукте НОТА Юнион получил повышение до руководителя отдела проектирования в вендоре НОТА (Компания Т1).</p>
-            <ul>
-              <li>Контроль работы других проектировщиков</li>
-              <li>Организация отдела</li>
-              <li>разработка общей дизайн-системы для нескольких продуктов</li>
-              <li>Аттестация/найм сотрудников в отдел проектирования</li>
-              <li>Организация стажировок</li>
-            </ul>
-          </li>
-          <li>
-            <p class="experience-role">Ведущий дизайнер | Т1 (Иннотех, продукт Юнион) | 2022 — 2023</p>
-            <p>Успешный перезапуск: в 2023 году полностью завершил редизайн продукта на базе новой дизайн-системы. Улучшение метрик команды и продукта (Время на основные сценарии -30%, рост TTM +25-35%).</p>
-            <ul>
-              <li>Провел аудит и выполнил редизайн продукта</li>
-              <li>Синхронизировал работу дизайна и разработки</li>
-              <li>Внедрил Storybook с актуальной библиотекой компонентов из Figma</li>
-            </ul>
-          </li>
-          <li>
-            <p class="experience-role">Senior UX/UI Designer | ГК Монополия | 2020 — 2021</p>
-            <ul>
-              <li>Развитие текущей дизайн-системы.</li>
-              <li>Разработка нового продуктового функционала.</li>
-              <li>Генерация продуктовых идей для платформы грузоперевозок.</li>
-            </ul>
-          </li>
-          <li>
-            <p class="experience-role">Lead UX/UI Designer | F2FGroup | 2019</p>
-            <p>Отвечал за полный цикл дизайн-работ: от первичной идеи, продуктовой логики и пользовательских сценариев до интерфейсов, прототипов, дизайн-системы и сопровождения реализации в разработке.</p>
-          </li>
-          <li>
-            <p class="experience-role">Lead UX/UI Designer | Devim | 2017 — 2019</p>
-            <p>Финтех-проекты: реализация полного цикла от сбора требований до запуска продуктов.</p>
-          </li>
-          <li>
-            <p class="experience-role">Product Designer | MAJOR | 2014 — 2017</p>
-            <p>Разработка нового продуктового функционала, генерация продуктовых идей для автомобильной тематики.</p>
-          </li>
-          <li>
-            <p class="experience-role">Фриланс и проектная работа | 2009 — 2013</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects">
-      <h2>проекты &amp; кейсы</h2>
-      <div class="projects-list">
-    <section class="project project-entry project-entry-split project-entry-internship">
-      <aside class="project-side-meta" aria-label="Стажировка metadata">
-        <a href="https://nota.tech/" target="_blank" rel="noopener">nota.tech</a>
-      </aside>
-      <article class="project-card">
-        <h3>Стажировка дизайнеров в НОТА (Т1)</h3>
-        <div class="project-card-grid">
-          <div class="project-preview project-preview-internship" aria-label="Стажировка дизайнеров в НОТА Т1">
-            <div class="project-preview-main-frame">
-              <img class="project-preview-main" loading="lazy" src="assets/project-internship-main.png" width="544" height="345" alt="Стажировка дизайнеров в НОТА Т1">
-            </div>
-            <span class="project-preview-floating" data-scroll-reveal>
-              <img loading="lazy" src="assets/project-internship-card.png" width="336" height="102" alt="Материалы стажировки дизайнеров">
-            </span>
-          </div>
-          <div class="project-card-copy">
-            <p>Организовал трёхмесячную стажировку для начинающих дизайнеров в НОТА Т1: собрал группу из 10 участников, подготовил структуру интенсива и систему оценки начальных и итоговых навыков стажёров.</p>
-            <div class="project-actions project-actions-stacked">
-              <a class="project-button" href="internship.html" aria-label="Подробнее о стажировке дизайнеров">
-                <img class="inline-icon" src="assets/project-icon-link.svg" width="24" height="24" alt="">
-                <span>Подробнее</span>
-              </a>
-              <span class="project-meta-item">
-                <img class="inline-icon" src="assets/project-icon-timer.svg" width="24" height="24" alt="">
-                <span>~2 минуты</span>
-              </span>
-            </div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="project project-entry">
-      <aside class="project-side-meta" aria-label="Union metadata">
-        <a href="https://nota.tech/products/union" target="_blank" rel="noopener">nota.tech/products/union</a>
-      </aside>
-      <article class="project-card">
-        <h3>Юнион — cистема автоматизации подбора персонала</h3>
-        <div class="project-preview project-preview-wide project-preview-union" aria-label="Юнион система автоматизации подбора персонала">
-          <video autoplay loop muted playsinline preload="metadata" poster="assets/project-union.png">
-            <source src="assets/union-case-presentation.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="project-card-copy project-card-copy-full">
-          <p>В кейсе рассказываю, как мы подошли к глобальному редизайну продукта: зачем он понадобился, какие этапы прошли и какие решения приняли. Отдельно разбираю версионность макетов, организацию новой дизайн-системы и то, как это помогло команде работать быстрее и согласованнее.</p>
-          <div class="project-actions">
-            <a class="project-button" href="union.html" aria-label="Подробнее о Юнион">
-              <img class="inline-icon" src="assets/project-icon-link.svg" width="24" height="24" alt="">
-              <span>Подробнее</span>
-            </a>
-            <span class="project-meta-row">
-              <span class="project-meta-item">
-                <img class="inline-icon" src="assets/project-icon-timer.svg" width="24" height="24" alt="">
-                <span>~5 минут</span>
-              </span>
-            </span>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="project project-entry project-entry-split">
-      <aside class="project-side-meta" aria-label="DION metadata">
-        <a href="https://diongo.ru/" target="_blank" rel="noopener">diongo.ru</a>
-      </aside>
-      <article class="project-card">
-        <h3>DION — кураторство дизайн-команды</h3>
-        <div class="project-card-grid project-card-grid-reversed">
-          <div class="project-card-copy">
-            <p>Курировал работу дизайнеров DION со стороны отдела проектирования НОТА. Участвовал в найме, помогал с адаптацией и проводил аттестации.</p>
-            <!--
-            <div class="project-actions project-actions-stacked">
-              <a class="project-button" href="enter.html" data-access-target="dion.html" aria-label="Подробнее о DION">
-                <img class="inline-icon" src="assets/project-icon-link.svg" width="24" height="24" alt="">
-                <span>Подробнее</span>
-              </a>
-              <span class="project-meta-row">
-                <span class="project-meta-item">
-                  <img class="inline-icon" src="assets/project-icon-timer.svg" width="24" height="24" alt="">
-                  <span>~3 минуты</span>
-                </span>
-                <span class="project-meta-item">
-                  <img class="inline-icon" src="assets/project-icon-password.svg" width="24" height="24" alt="">
-                  <span>Потребуется пароль</span>
-                </span>
-              </span>
-            </div>
-            -->
-            <div class="project-actions project-actions-stacked">
-              <a class="project-button" href="dion.html" aria-label="Подробнее о DION">
-                <img class="inline-icon" src="assets/project-icon-link.svg" width="24" height="24" alt="">
-                <span>Подробнее</span>
-              </a>
-            </div>
-          </div>
-          <div class="project-preview project-preview-dion" aria-label="DION платформа корпоративных коммуникаций">
-            <img loading="lazy" src="assets/project-dion.png" width="405" height="366" alt="DION платформа корпоративных коммуникаций">
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="project project-entry">
-      <aside class="project-side-meta" aria-label="Monopoly metadata">
-        <a href="https://monopoly.online/" target="_blank" rel="noopener">monopoly.online</a>
-      </aside>
-      <article class="project-card project-card-tall-image">
-        <div class="project-card-copy project-card-copy-full">
-          <h3>Платформа грузоперевозок Монополия</h3>
-          <p>Развитие новой дизайн-системы и продуктового функционала. Генерация продуктовых идей для платформы, валидация решений через прототипы и фокус-группы. Работа с тяжёлыми операционными интерфейсами для логистов и водителей.</p>
-        </div>
-        <div class="project-preview project-preview-monopoly project-lightbox-preview" aria-label="Платформа грузоперевозок Монополия">
-          <img data-lightbox-trigger loading="lazy" src="assets/project-monopoly.png" width="720" height="841" alt="Платформа грузоперевозок Монополия">
-          <span class="project-overlay-button">
-            <img class="inline-icon" src="assets/project-icon-zoom.svg" width="24" height="24" alt="">
-            <span>Рассмотреть</span>
-          </span>
-        </div>
-      </article>
-    </section>
-
-    <section class="project project-entry">
-      <aside class="project-side-meta" aria-label="Devim metadata">
-        <a href="https://devim.team/" target="_blank" rel="noopener">devim.team</a>
-      </aside>
-      <article class="project-card project-card-devim">
-        <div class="project-card-copy project-card-copy-full">
-          <h3>Финтех-продукты Devim</h3>
-          <p>Реализация полного цикла от сбора требований до запуска продуктов. Менеджмент UX/UI-команды. Заказчики: МТС, Сбербанк (POS-терминалы), CashWagon, До зарплаты.</p>
-        </div>
-        <div class="project-devim-gallery">
-          <div class="project-devim-preview">
-            <img loading="lazy" src="assets/project-devim-1.png" width="800" height="600" alt="Devim визуальная айдентика">
-          </div>
-          <img loading="lazy" src="assets/project-devim-2.png" width="800" height="600" alt="Devim мобильные интерфейсы">
-        </div>
-        <div class="project-card-grid project-card-grid-reversed project-devim-trading-row">
-          <div class="project-card-copy">
-            <p>Одной из моих задач было проектирование профессионального инструмента для трейдинга. Главный вызов заключался в том, что интерфейс должен был одновременно поддерживать высокую скорость работы, точность действий и удобство при большом объёме данных.</p>
-            <div class="project-actions">
-              <a class="project-button" href="devim.html" aria-label="Подробнее о финтех-продуктах Devim">
-                <img class="inline-icon" src="assets/project-icon-link.svg" width="24" height="24" alt="">
-                <span>Подробнее</span>
-              </a>
-              <span class="project-meta-item">
-                <img class="inline-icon" src="assets/project-icon-timer.svg" width="24" height="24" alt="">
-                <span>~1-2 минуты</span>
-              </span>
-            </div>
-          </div>
-          <div class="project-preview project-preview-devim-trading" aria-label="Devim трейдинговый интерфейс">
-            <img loading="lazy" src="assets/project-devim-trading.png" width="617" height="305" alt="Devim трейдинговый интерфейс">
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="project project-entry">
-      <aside class="project-side-meta" aria-label="151eye">
-        <a href="https://151eye.ru/" target="_blank" rel="noopener">151eye.ru</a>
-      </aside>
-      <article class="project-card">
-        <div class="project-card-copy project-card-copy-full">
-          <h3>Система оценки персонала 151eye</h3>
-          <p>Интеллектуальная система для оценки компетенций и благонадежности кадров по голосу с точностью 96%</p>
-        </div>
-        <div class="project-preview project-preview-wide project-preview-151eye" aria-label="Система оценки персонала 151eye">
-          <img loading="lazy" src="assets/project-151eye.png" width="849" height="531" alt="Система оценки персонала 151eye">
-        </div>
-        <div class="project-card-copy project-card-copy-full">
-          <p>Спроектировал с нуля интерфейс системы оценки персонала 151 eye: от исследования HR-процессов и пользовательских ролей до UX-прототипов, визуальной системы, аналитики и сценариев прохождения оценки.</p>
-          <!--
-          <div class="project-actions">
-            <a class="project-button" href="enter.html" data-access-target="151eye.html" aria-label="Подробнее о 151eye">
-              <img class="inline-icon" src="assets/project-icon-link.svg" width="24" height="24" alt="">
-              <span>Подробнее</span>
-            </a>
-            <span class="project-meta-row">
-              <span class="project-meta-item">
-                <img class="inline-icon" src="assets/project-icon-timer.svg" width="24" height="24" alt="">
-                <span>Кейс на 2 минуты</span>
-              </span>
-              <span class="project-meta-item">
-                <img class="inline-icon" src="assets/project-icon-password.svg" width="24" height="24" alt="">
-                <span>Потребуется пароль</span>
-              </span>
-            </span>
-          </div>
-          -->
-        </div>
-      </article>
-    </section>
-
-    <section class="project project-entry project-entry-archive">
-      <article class="project-card">
-        <div class="project-card-copy project-card-copy-full">
-          <h3>Лендинги и старые материалы</h3>
-          <p>Дальше идут небольшие и старые работы (5 и более лет назад). Если будут какие-то вопросы, то всегда с радостью отвечу на них.</p>
-        </div>
-        <div class="project-landing-grid">
-          <div class="project-landing-preview project-lightbox-preview">
-            <img data-lightbox-trigger loading="lazy" src="assets/project-landing-studybay.png" width="348" height="548" alt="Спецпроект для Studybay">
-            <span class="project-overlay-actions">
-              <span class="project-overlay-button">
-                <img class="inline-icon" src="assets/project-icon-zoom.svg" width="24" height="24" alt="">
-                <span>Рассмотреть</span>
-              </span>
-              <a class="project-overlay-button project-overlay-figma" href="https://www.figma.com/design/PEKfFpbCqr4uQBDECIEtw6li/Chatbot-Studybay?node-id=522-285&t=v1cmG1Ur946ffaAP-1" target="_blank" rel="noopener" aria-label="Открыть макет Studybay в Figma">
-                <img class="inline-icon union-figma-icon" src="assets/union-case-figma.svg" width="11" height="16" alt="">
-                <span>Открыть в Figma</span>
-              </a>
-            </span>
-          </div>
-          <div class="project-landing-preview project-lightbox-preview">
-            <img data-lightbox-trigger loading="lazy" src="assets/project-landing-friends.png" width="348" height="548" alt="Лендинг для друзей">
-            <span class="project-overlay-actions">
-              <span class="project-overlay-button">
-                <img class="inline-icon" src="assets/project-icon-zoom.svg" width="24" height="24" alt="">
-                <span>Рассмотреть</span>
-              </span>
-              <a class="project-overlay-button project-overlay-figma" href="https://www.figma.com/design/2zK5uqHVv8Yd46FORNgMbt/Cat--main-?node-id=1-3&t=y6Xm9QvCQwiEzUrL-1" target="_blank" rel="noopener" aria-label="Открыть макет лендинга для друзей в Figma">
-                <img class="inline-icon union-figma-icon" src="assets/union-case-figma.svg" width="11" height="16" alt="">
-                <span>Открыть в Figma</span>
-              </a>
-            </span>
-          </div>
-        </div>
-        <p class="project-caption">Спецпроект для компании Studybay и лендинг для своих друзей. По ссылкам выше можно посмотреть на реальные макеты лендингов и объем работ. Вся графика и дизайн были выполнены мной.</p>
-      </article>
-    </section>
-
       </div>
     </section>
 
@@ -476,26 +423,15 @@
     <section class="section contact-section" id="contacts">
       <h2>Контакты</h2>
       <div class="contact-list">
-        <a class="contact-item" href="https://t.me/saartr" target="_blank" rel="noopener">
-          <span>TELEGRAM</span>
-          <p>Ну тут все понятно</p>
-        </a>
-        <a class="contact-item" href="https://www.linkedin.com/in/saartr/" target="_blank" rel="noopener">
-          <span>LINKEDIN</span>
-          <p>Есть рекомендации на меня и какие-то рабочие публикации</p>
-        </a>
-        <a class="contact-item" href="https://www.behance.net/saartr" target="_blank" rel="noopener">
-          <span>BEHANCE</span>
-          <p>Это архивные материалы из прошлых проектов</p>
-        </a>
-        <a class="contact-item" href="https://github.com/Saartr/mihmih.pro" target="_blank" rel="noopener">
-          <span>GITHUB</span>
-          <p>Использую для pet-проектов</p>
-        </a>
-        <a class="contact-item" href="https://spb.hh.ru/resume/c5346b50ff05c0d59c0039ed1f4d75697a5553" target="_blank" rel="noopener">
-          <span>HEADHUNTER CV</span>
-          <p>Пусть будет тк оно может быть актуальнее, чем версия этого сайта</p>
-        </a>
+        <a class="contact-item" href="https://t.me/saartr" target="_blank" rel="noopener"><span>Telegram</span> @saartr</a>
+        <a class="contact-item" href="mailto:saartrr@gmail.com"><span>Почта</span> saartrr@gmail.com</a>
+        <a class="contact-item" href="tel:+79818223244"><span>Телефон</span> +7 981 822 32 44</a>
+      </div>
+      <div class="profile-links">
+        <a href="https://www.linkedin.com/in/saartr/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.behance.net/saartr" target="_blank" rel="noopener">Behance</a>
+        <a href="https://github.com/Saartr/mihmih.pro" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://spb.hh.ru/resume/c5346b50ff05c0d59c0039ed1f4d75697a5553" target="_blank" rel="noopener">Резюме на hh.ru</a>
       </div>
 
       <footer class="footer-note">© Скворцов Михаил, 2026. Часть интерфейсов в кейсе основана на публично доступных материалах продукта. Все данные обезличены, а отдельные экраны адаптированы или реконструированы для демонстрации моего вклада и UX/UI-процесса.</footer>
@@ -504,9 +440,9 @@
 
   <nav class="side-menu" aria-label="Навигация по странице">
     <div class="side-menu-links">
-      <a class="side-menu-link" href="#publications" data-menu-link="publications">Публикации</a>
       <a class="side-menu-link is-active" href="#experience" data-menu-link="experience">Опыт</a>
       <a class="side-menu-link" href="#projects" data-menu-link="projects">Проекты</a>
+      <a class="side-menu-link" href="#publications" data-menu-link="publications">Публикации</a>
       <a class="side-menu-link" href="#about" data-menu-link="about">Обо мне</a>
       <a class="side-menu-link" href="#contacts" data-menu-link="contacts">Контакты</a>
     </div>
