@@ -25,7 +25,6 @@
   const scrollRevealItems = Array.from(document.querySelectorAll('[data-scroll-reveal]'));
   const experienceTimeline = document.querySelector('[data-experience-timeline]');
   const experienceTimelineTrigger = document.querySelector('[data-experience-timeline-trigger]');
-  const percentCounters = Array.from(document.querySelectorAll('[data-count-percent]'));
   const aboutSidePhoto = document.querySelector('.about-side-photo');
 
   const inlineVideo = document.querySelector('video[data-play-in-view]');
@@ -327,46 +326,6 @@
       timelineObserver.observe(experienceTimelineTrigger);
     } else {
       experienceTimeline.classList.add('is-revealed');
-    }
-  }
-
-  if (percentCounters.length) {
-    const formatCounter = (counter, value) => {
-      const prefix = counter.dataset.countPrefix || '';
-      const suffix = counter.dataset.countSuffix || '';
-      counter.textContent = `${prefix}${Math.round(value)}${suffix}`;
-    };
-
-    const animateCounter = (counter) => {
-      const target = Number(counter.dataset.countPercent || 0);
-      const duration = 1100;
-      const start = performance.now();
-
-      const tick = (now) => {
-        const progress = Math.min(1, (now - start) / duration);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        formatCounter(counter, target * eased);
-        if (progress < 1) window.requestAnimationFrame(tick);
-      };
-
-      formatCounter(counter, 0);
-      window.requestAnimationFrame(tick);
-    };
-
-    if ('IntersectionObserver' in window) {
-      const counterObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            animateCounter(entry.target);
-          } else {
-            formatCounter(entry.target, 0);
-          }
-        });
-      }, { threshold: 0.65 });
-
-      percentCounters.forEach((counter) => counterObserver.observe(counter));
-    } else {
-      percentCounters.forEach(animateCounter);
     }
   }
 

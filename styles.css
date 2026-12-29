@@ -2634,6 +2634,10 @@ h3 {
   text-transform: uppercase;
 }
 
+.internship-stat-value > span {
+  color: var(--accent);
+}
+
 .internship-stat-label {
   margin: 0;
   color: var(--muted);
@@ -3005,14 +3009,6 @@ h3 {
   width: 38px;
   height: 33px;
   object-fit: contain;
-}
-
-.union-results-grid .internship-stat-value span {
-  color: var(--accent);
-}
-
-.internship-stat-value [data-count-percent] {
-  color: var(--accent);
 }
 
 .union-note {
